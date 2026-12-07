@@ -8,4 +8,4 @@ git clone https://github.com/kaan93597/adminpaneltarama/
 
 cd adminpaneltarama
 
-python3 taramayap.py example.com
+python3 tarama.py example.com
